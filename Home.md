@@ -1,4 +1,4 @@
-# Secretly Waiting
+``````# Secretly Waiting
 
 
 I have been secretly hoping and waiting for him to finally act on something I really think he's been wanting to do for a while now. He mentioned it and had the go ahead but it didn't turn out like that. It was down right amazing awesome sex, but still not what was anticipated. How do I get him interested? For in my mind - - - - and sex on the agenda - - - - to get things going - - - - 
@@ -16,4 +16,28 @@ It isn't long before I can hear him in his gadget bag. I expect to hear that cli
 I wanted to feel him deep inside me by this point. I want to feel you inside me. 'What naughty little girl? I didn't hear you. ' I want you to fuck me sir! Please sir. 'thats better. Then I feel two quick swats on my ass. 'I'm going to fuck that ass so good here in a min.' He keeps sliding that smooth glass in and out of puckered entrance slow and deep. 'but since you're all tied down, you won't be able to reach that little button. So this little wedge will help. Raise up a little off the stool.' I hear him in the gadget bag and he takes out the glass and replaces it with something bigger. As he slides it in and out I feel some sort of a pillow work its way up to my pleasure button. 'now wiggle and check to see if its in the right spot'. As I confirm its location, I feel his cock start pushing into my soaking wet box. As I accommodate his length, I can feel him and the toy assaulting me at the same time. 
 It was close to sending me over the edge and then I feel both slid free. Then I feel several slaps on my ass. One cheek after the other. Hard. Then I feel his slick tip start pushing into my awaiting rear entrance. Then I feel that first initial tightening of resistance. Regardless of what I crave. I feel those welcome solid contacts with my ass cheek. As he just sits still he repeats the stinging on the other one, I start to roll my hips a little then stop remembering not to move. 'it's ok my naughty little girl. You can move now if you need to. But just little movements.' I then instantly feel myself begin to roll. I want to feel his length inside me. With each roll I push back trying welcome the intrusion that I've been longing for. I feel more slaps, hard on each side as my hole relaxes in anticipation. Then I feel slick stuff run down to my soaking wet pussy as his hand grabs some and know he's slicking himself up. 
 Just then I give one good push back and hear him moan deeply, as his cock makes it past the last point of resistance. 'that's my naughty girl. You like having my cock in your ass, don't you?' Yes sir. I like your cock in my tight little ass. Then more slaps are followed with his pulling out real slow and adding more slick back so there's no resistance. Then he slides back in and I start rubbing my hard, erect clit on the wedge between me and the stool. Just then he pulls out and the toy that had been assaulting my rear entry slides into my wet pussy so there is that full feeling when he pushes his hard length back into my waiting rear entrance. He starts to pull out and then going back in deep into my ass. Steady pumping motions touching depths untouched before now. My rubbing my clit has become a constant movement by this point. You like fucking your naughty girls ass don't you? 'oh yes baby you know I do.. that's the tightest little ass.' I'm gonna come I blurt out. 'I am right behind you' My body is tense like never before. My toes curl and lock up. I can feel my hole tighten its grip around his cock as he picks up the pace a little. His moan is deepened when I squeeze and clamp down on him. Just then he pushes in deep and realize his load is being released. I roll my hips around enjoying feeling totally sated and spent. The wait is over.
- 
+ ``````
+
+<a href="http://indianxv.com/carly_rae_-_she_loves_the_creampie_indian_man_and_white_woman_-video-19304471">Carly Rae - She Loves The Creampie (Indian Man &amp; White Woman)</a><br />
+<a href="http://indianxv.com/sislovesme_-_stepsis_practices_anal_with_my_cock-video-29213333">SisLovesMe - Stepsis Practices Anal With My Cock</a><br />
+<a href="http://indianxv.com/wow_lucky_dude_gets_blown_by_gorgeous_blonde-video-28029685">Wow lucky dude gets blown by gorgeous blonde</a><br />
+<a href="http://indianxv.com/mofos.com_-_marsha_may_-_stranded_teens_new-video-26916809">Mofos.com - Marsha May - Stranded Teens new</a><br />
+<a href="http://indianxv.com/--milfrombrazil-hcvlat0008-video-29210923">--milfrombrazil-HCVLAT0008</a><br />
+<a href="http://indianxv.com/dv-174_c-video-27639501">DV-174 C</a><br />
+<a href="http://indianxv.com/beautiful_and_sexy_amateur_gets_romantic_fucking_and_sticky_facial_-_free_teen_porn_-_xxx_video-video-19011301">Beautiful and sexy amateur gets romantic fucking and sticky facial - Free Teen Porn - XXX Video</a><br />
+<a href="http://indianxv.com/homemade_sex_couple-video-27263793">Homemade Sex Couple</a><br />
+<a href="http://indianxv.com/sweet_hot_cutie_gets_fucked_hard-video-3940758">Sweet hot cutie gets fucked hard</a><br />
+<a href="http://indianxv.com/pregnant_mature_lesbian_sex-video-26138481">pregnant mature lesbian sex</a><br />
+<a href="http://indianxv.com/sexy_girl_is_playing_horny_games_on_the_huge_bed-video-13231229">Sexy girl is playing horny games on the huge bed</a><br />
+<a href="http://indianxv.com/mydirtyhobby_-_fitness_maus_loves_a_good_slow_motion_facial-video-29332925">Mydirtyhobby &ndash; Fitness Maus loves a good slow motion facial</a><br />
+<a href="http://indianxv.com/6861148_whats_not_to_love_about_her_she_is_such_a_keeper-video-26812669">6861148 whats not to love about her she is such a keeper </a><br />
+<a href="http://indianxv.com/delicious_asian_babes_enjoy_a_double_ended_dildo-video-26173931">Delicious Asian babes enjoy a double ended dildo</a><br />
+<a href="http://indianxv.com/ass_traffic_anna_taylor_double_penetration_anal_hardcore_scene-video-18848699">Ass Traffic Anna Taylor double penetration anal hardcore scene</a><br />
+<a href="http://indianxv.com/chloro_pool-video-24111335">Chloro Pool</a><br />
+<a href="http://indianxv.com/leah_gotti_e_keisha_grey_anal_fisrt_tubechan.com-video-23231375">Leah Gotti e Keisha Grey Anal Fisrt TUBECHAN.com</a><br />
+<a href="http://indianxv.com/my_favorite_italian_pornstars_asia_d_argento_3-video-29334313">My favorite italian pornstars: Asia D&#039;Argento # 3</a><br />
+<a href="http://indianxv.com/eurobabesworldla_truffa_03-video-28600143">EUROBABESWORLDLa truffa 03</a><br />
+<a href="http://indianxv.com/face_fucking_with_facial-video-29243043">Face Fucking With Facial</a><br />
+<a href="http://indianxv.com/teeny_lovers_-_satisfaction_on_massage_table-video-28068823">Teeny Lovers - Satisfaction on massage table</a><br />
+<a href="http://indianxv.com/cute_teen_face_sitting-video-11276882">Cute teen face sitting</a><br />
+<a href="http://indianxv.com/megantyler_gagging-video-13110633">MeganTyler gagging</a><br />
